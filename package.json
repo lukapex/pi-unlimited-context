@@ -1,20 +1,31 @@
 {
   "name": "pi-unlimited-context",
   "version": "1.0.0",
-  "description": "No-model compaction for Pi — deterministic state ledger + soft-prune + auto-recall",
+  "description": "Unlimited context for AI agents & local LLMs — no-model compaction, state ledger, soft-prune & auto-recall. 100% CPU, no API calls.",
   "main": "trim.js",
   "type": "module",
   "scripts": {
     "test": "node test-trim.mjs"
   },
   "keywords": [
-    "pi",
+    "ai",
     "llm",
-    "context",
+    "local-llm",
+    "ai-agent",
+    "context-window",
+    "context-management",
     "compaction",
-    "memory",
-    "deterministic",
-    "no-model"
+    "ai-memory",
+    "memory-management",
+    "unlimited-context",
+    "llama-cpp",
+    "coding-agent",
+    "deterministic-ai",
+    "prompt-engineering",
+    "cpu-only",
+    "kv-cache",
+    "pi",
+    "extension"
   ],
   "author": "lukapex",
   "license": "MIT",
