@@ -1,0 +1,25 @@
+{
+  "name": "pi-unlimited-context",
+  "version": "1.0.0",
+  "description": "No-model compaction for Pi — deterministic state ledger + soft-prune + auto-recall",
+  "main": "trim.js",
+  "type": "module",
+  "scripts": {
+    "test": "node test-trim.mjs"
+  },
+  "keywords": [
+    "pi",
+    "llm",
+    "context",
+    "compaction",
+    "memory",
+    "deterministic",
+    "no-model"
+  ],
+  "author": "lukapex",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lukapex/pi-unlimited-context.git"
+  }
+}
