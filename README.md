@@ -40,7 +40,7 @@ Pi Unlimited Context is a deterministic, CPU-only extension that gives Pi **unli
 - **ARG PURGE**: big arguments of old successful writes → "[omitted, file is on disk at ...]"
 
 ### 7. Protected Files
-- Plan files (`.arrow/plans`), `AGENTS.md`, `CLAUDE.md`, skill `.md` files — **never trimmed**
+- Important project documents (task plans, agent instruction files like `AGENTS.md`/`CLAUDE.md`, documentation and skill files) are recognized by pattern and **never trimmed** — compaction and pruning skip them entirely, so your ground-truth docs always stay intact in context.
 
 ## Installation
 
