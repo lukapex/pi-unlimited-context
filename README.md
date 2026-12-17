@@ -1,8 +1,12 @@
 # Pi Unlimited Context
 
-**No-model compaction for Pi — deterministic state ledger + soft-prune + auto-recall**
+**Unlimited context for AI agents & local LLMs — no-model compaction, state ledger, soft-prune & auto-recall**
 
-Pi Unlimited Context is a deterministic, CPU-only extension that gives Pi **unlimited context** by compacting old tool outputs and user messages into a compact state ledger, then intelligently pruning and recalling relevant information when needed.
+> **Keywords:** AI agent memory · local LLM context window · LLM context management · unlimited context · no-model compaction · deterministic summarization · CPU-only AI · llama.cpp memory · coding agent memory · prompt engineering · KV cache optimization
+
+**Pi Unlimited Context** is a deterministic, CPU-only extension for AI coding agents (built for [Pi](https://github.com/earendil-works/pi-mono)) that delivers **unlimited context** for local LLMs and cloud models alike. Instead of paying for another LLM summarization call, it compacts old tool outputs into a **deterministic state ledger**, softly prunes context at smart thresholds, and **auto-recalls** relevant history — semantically and by exact identifier — so long sessions never lose critical facts.
+
+Perfect for: **local AI models** (llama.cpp, Ollama, vLLM), **AI agents** that run for hours, **coding assistants** that need to remember everything they've done, and anyone fighting **context window overflow** without burning tokens on summaries.
 
 ## Features
 
